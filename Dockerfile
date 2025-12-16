@@ -22,6 +22,6 @@ RUN playwright install chromium --with-deps
 
 COPY . .
 
-ENV PORT=10000
+# Remove the old ENV PORT=10000 if you had it (not needed)
 
-CMD ["gunicorn", "-b", "0.0.0.0:$PORT", "app:app"]
+CMD exec gunicorn -b 0.0.0.0:$PORT app:app
