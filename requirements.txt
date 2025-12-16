@@ -1,0 +1,6 @@
+flask
+playwright
+axe-playwright-python
+beautifulsoup4
+reportlab
+gunicorn

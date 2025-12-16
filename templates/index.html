@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accessibility Suite</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; }
+        form { display: flex; flex-direction: column; gap: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Accessibility Suite (WCAG Audit + Auto-Fix + PDF Report)</h1>
+    <form method="POST">
+        <label for="url">Website URL:</label>
+        <input type="url" id="url" name="url" placeholder="https://example.com" required style="padding:8px;font-size:16px;">
+        
+        <label>
+            <input type="checkbox" name="apply_fix" checked>
+            Apply automatic fixes (adds lang, alt texts, etc.)
+        </label>
+        
+        <button type="submit" style="padding:10px;font-size:16px;">Run Audit</button>
+    </form>
+    
+    {% if message %}
+        <p><strong>{{ message }}</strong></p>
+    {% endif %}
+</body>
+</html>
